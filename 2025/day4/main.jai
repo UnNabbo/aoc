@@ -25,13 +25,18 @@ solve :: (map: []string) -> int{
 				}
 			}
 			if count < 4 {
-				map[y][x] = #char ".";
+				#if !ONLY_ANSWER_1 then map[y][x] = #char ".";
 				removed += 1;
 			}
 		}
 	}
-	if removed then return removed + solve(map);
-	else return 0;
+	
+	#if ONLY_ANSWER_1{
+		return removed;
+	}else{
+		if removed then return removed + solve(map);
+			else return 0;
+	}
 }
 
 main :: (){
