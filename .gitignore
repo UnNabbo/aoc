@@ -2,4 +2,5 @@
 jails.json
 .dumbjump
 *.pdb
+*.rdi
 *.exe
