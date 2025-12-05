@@ -4,9 +4,12 @@
 #import "String";
 
 ONLY_ANSWER_1 :: false;
+#if ONLY_ANSWER_1 {
+	LENGTH ::  2;
+} else{
+	LENGTH :: 12;
+}
 
-
-LENGTH :: 12;
 solve :: (line: string, start := 0, pvalue := 0, iter := 1) -> int{
 	v, vi : int = -1;
 	for start..line.count - 1 {
@@ -30,7 +33,6 @@ main :: (){
 	for line: lines{
 		if !line.count then break;
 		ans += solve(line);
-		print("\n");
 	}
 	print("\nANS: %\n", ans);
 }
