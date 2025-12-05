@@ -1,0 +1,5 @@
+.build/
+jails.json
+.dumbjump
+*.pdb
+*.exe
